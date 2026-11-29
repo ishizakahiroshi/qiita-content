@@ -7,11 +7,13 @@ tags:
   - MCP
   - 生成AI
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-11-29T16:04:29+09:00'
+id: 0ad7269d33b71ebf8b0b
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 ![家族の台帳と、そこを指す1枚の案内板に、いくつものAIが集まる絵](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-11-29_family-ledger-one-entry_hero.png)
 
