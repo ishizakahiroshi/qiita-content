@@ -25,6 +25,11 @@ agreed_posting_campaign_term: false
 
 ![一覧を1つにまとめる、案内ページを1枚作る、どのAIも同じ答え、の3段の要約](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-11-29_family-ledger-one-entry_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-11-29_family-ledger-one-entry-for-ai/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 ## これをやると何が嬉しいか
 
 ![台帳を1つの入口にすると何が嬉しいか。前に困っていたことと今の状態を5組で並べた図](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/03_2026-11-29_family-ledger-one-entry_fig-benefits.png)
