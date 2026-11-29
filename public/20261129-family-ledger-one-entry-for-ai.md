@@ -7,7 +7,7 @@ tags:
   - MCP
   - 生成AI
 private: false
-updated_at: '2026-11-29T16:04:29+09:00'
+updated_at: '2026-11-29T16:22:57+09:00'
 id: 0ad7269d33b71ebf8b0b
 organization_url_name: null
 slide: false
