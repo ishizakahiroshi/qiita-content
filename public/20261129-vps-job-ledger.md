@@ -1,17 +1,19 @@
 ---
-title: "VPSに振った仕事の完了をどう判定するか。SSH失敗と再試行を台帳で追う"
+title: VPSに振った仕事の完了をどう判定するか。SSH失敗と再試行を台帳で追う
 tags:
-  - VPS
+  - vps
   - SSH
   - Git
-  - OracleCloud
+  - oraclecloud
   - 運用
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-11-29T16:38:11+09:00'
+id: f5419d02a7aadbd4a116
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![試験用の依頼と仕事の台帳](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-11-29_vps-job_hero.png)
