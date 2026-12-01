@@ -26,6 +26,11 @@ agreed_posting_campaign_term: false
 
 ![自律保守・案件整理・人間の判断](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-02_iris-cognitive-load_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-02_iris-cognitive-load/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 AIエージェントにコードを書いてもらうところまでは進んだのですが、次に調べるリポジトリを選んだり、既存Issueと照合したり、担当を決めたりするのは、まだ自分の仕事です。
 
 ここをMany Irisに任せたい。今回はその設計案を書きます。**以下の横断的な自律保守・案件集約は未実装の構想で、現行機能の使い方ではありません。**
