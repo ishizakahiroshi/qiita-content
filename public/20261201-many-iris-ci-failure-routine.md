@@ -26,6 +26,11 @@ agreed_posting_campaign_term: false
 
 ![記事の要約](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-01_many-iris-ci-failure-routine_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-01_many-iris-ci-failure-routine/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 11月30日の夜から、日付が変わった12月1日にかけて、自作の作業看板 Many Iris に機能を 3 つ入れて、本番に出しました。Many Iris には版の番号を付けていないので、「v いくつが出ました」とは言えません。今回の更新、と呼びます。
 
 きっかけは 11 月 21 日です。AI と一緒に開発する道具の Orca（https://orca.dev/docs/bots）と T3 Code（https://github.com/pingdotgg/t3code）を見比べて、Many Iris に足すものを選びました。欲しくなったのは機能の名前ではなく、流れのほうでした。予定や出来事で仕事が始まって、人の返事が要るところだけ人に返ってくる。その流れに要る 3 つを残して、今回それが全部入りました。
