@@ -7,7 +7,7 @@ tags:
   - AIエージェント
   - 問い合わせ
 private: false
-updated_at: '2026-12-02T05:22:36+09:00'
+updated_at: '2026-12-02T05:28:22+09:00'
 id: a845899e8e0aeff6225a
 organization_url_name: null
 slide: false
