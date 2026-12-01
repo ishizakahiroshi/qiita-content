@@ -1,5 +1,5 @@
 ---
-title: "AIエージェントに仕事の選定も任せる。Many Irisの自律保守・案件集約の設計案"
+title: AIエージェントに仕事の選定も任せる。Many Irisの自律保守・案件集約の設計案
 tags:
   - AIエージェント
   - 個人開発
@@ -7,11 +7,13 @@ tags:
   - ManyIris
   - 認知負荷
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-02T06:34:02+09:00'
+id: a1c5dc09de3ddd0cda1b
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![AIに仕事の管理を任せる構想](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-02_iris-cognitive-load_hero.png)
