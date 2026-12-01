@@ -1,5 +1,5 @@
 ---
-title: "問い合わせ台帳600件をAIで「届いた形」に仕分ける。質問・改善案・手段の依頼ごとに聞き返し、相手の癖をAIに引き継ぐ"
+title: 問い合わせ台帳600件をAIで「届いた形」に仕分ける。質問・改善案・手段の依頼ごとに聞き返し、相手の癖をAIに引き継ぐ
 tags:
   - 業務改善
   - 生成AI
@@ -7,11 +7,13 @@ tags:
   - AIエージェント
   - 問い合わせ
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-02T05:22:36+09:00'
+id: a845899e8e0aeff6225a
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![いろいろな形で届く問い合わせを仕分ける](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-02_troubles_hero.png)
