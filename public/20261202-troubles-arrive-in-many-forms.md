@@ -26,6 +26,11 @@ agreed_posting_campaign_term: false
 
 ![「使いづらい」は7件ほど、形のままだと往復が増える、形ごとに聞き返す一言、の3つの要約](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-02_troubles_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-02_troubles-arrive-in-many-forms/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 ## やったことの全体
 
 社内の業務システムを作りながら、使う人からの問い合わせに答えています。問い合わせは番号を振って、請求・給与・全体の3つの台帳に残しています。
