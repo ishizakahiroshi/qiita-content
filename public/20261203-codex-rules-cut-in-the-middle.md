@@ -26,6 +26,11 @@ agreed_posting_campaign_term: false
 
 ![抜かれる・気づけない・直せないの3点まとめ](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-03_codex-rules-cut_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-03_codex-rules-cut-in-the-middle/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 Codex CLI（0.173.0）で、`AGENTS.md` から「このファイルを読め」と指した指示ファイルが、真ん中を抜かれた状態でモデルに渡っていました。モデルは gpt-6.2-astra です。
 
 手元に残っていたセッション記録 118 本を数えて分かったことと、確かめ方をまとめます。ここでは指示ファイルの中身を「決まり」と呼びます。
