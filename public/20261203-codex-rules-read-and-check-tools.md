@@ -1,17 +1,19 @@
 ---
-title: "Codex CLI に指示ファイルを最後まで読ませる: 確認番号つきで小分けに渡し、セッション記録で点検する"
+title: 'Codex CLI に指示ファイルを最後まで読ませる: 確認番号つきで小分けに渡し、セッション記録で点検する'
 tags:
-  - Codex
+  - codex
   - CodexCLI
   - OpenAI
   - AGENTS.md
   - PowerShell
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-03T12:12:16+09:00'
+id: 70dbe1ecb7c5c6fbd2ac
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![真ん中に確認の番号の札が挟まった決まりの束と、それを読むAI](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-03_codex-rules-tools_hero.png)
