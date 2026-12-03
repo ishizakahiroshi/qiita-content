@@ -26,6 +26,11 @@ agreed_posting_campaign_term: false
 
 ![小分けに渡す・番号で確かめる・終わりに点検するの3点まとめ](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-03_codex-rules-tools_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-03_codex-rules-read-and-check-tools/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 Codex CLI（0.173.0）は、コマンドの出力が上限を超えると、頭と尻尾を残して真ん中を抜きます。上限は、呼び出しごとにモデルが付ける `max_output_tokens` で、付けなければ 10,000 トークンです（[0.173.0 の unified_exec/mod.rs](https://github.com/openai/codex/blob/rust-v0.173.0/codex-rs/core/src/unified_exec/mod.rs)）。`AGENTS.md` から「このファイルを読め」と指した指示ファイルは、その読み取りの出力としてモデルに渡るので、真ん中が欠けます。
 
 この記事は、その対策として作った PowerShell のスクリプト 2 本と、Codex（gpt-6.2-astra）に実際に使わせて測った結果です。指示ファイルの中身は、ここでも「決まり」と呼びます。
