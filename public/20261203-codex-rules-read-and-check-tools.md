@@ -21,7 +21,7 @@ agreed_posting_campaign_term: false
 先に、結論を3行で書きます。
 
 - 決まりを1ページずつ渡して、真ん中に挟んだ確認の番号を返さないと次が出ない道具を作りました。試した6回とも、4つのファイルが100%届いています。
-- 仕事の終わりに、記録を数えて「異常なし」か「異常あり」を1行で出す点検も作りました。読んだふりの読み直しも、数字で見分けました。見分けられない読み方も、あとから 1 つ見つかっています。
+- 仕事の終わりに、記録を数えて「異常なし」か「異常あり」を1行で出す点検も作りました。読んだふりの読み直しも、数字で見分けました。見分けられない読み方も 1 つあとから見つかり、直しました。
 - 道具より先に効いたのは、入口の一文でした。「読む」と書いた回は、AIが道具のファイルを開いて眺めただけで終わっています。
 
 ![小分けに渡す・番号で確かめる・終わりに点検するの3点まとめ](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-03_codex-rules-tools_infographic.png)
@@ -379,6 +379,8 @@ exit 0
 
 どちらかが 95% 未満なら「異常あり」です。終了コードは、異常なしが 0、異常ありが 2、記録を特定できないときが 3 です。
 
+切られていないのに、届いた割合が低い資料もあります。モデルがプログラムの中で受け取り、選んだ行だけを出したときです。これは異常にせず、「資料 4 本のうち 3 本は一部だけ」と 1 行目に出します（2026-12-03 追記。理由は「見分けられなかった回」）。
+
 ### 記録のどの行を使うか
 
 | 行の種類 | 使い道 |
@@ -455,9 +457,19 @@ Codex の code mode では、モデルが JavaScript を書いて、その中か
 
 モデルは、3 本とも JavaScript の中で受け取っていました。出力したのは、先頭と末尾の数行、行の形の一覧、「out.txt」という言葉が入った行だけです。途中で切られたのではなく、モデルが自分で選んで出しています。点検が「欠け」と数えるのは、切り詰めの印がある読み取りだけなので、「欠けなし」になりました。
 
-この仕事の手順書には「out.txt と書いてある手順だけを行う」と書いてあるので、選び方は合っていて、できたファイルも正しい内容でした。ただ、その言葉が入っていない行に大事なことが書いてあれば、見落としても「異常なし」と出ます。
+この仕事の手順書には「out.txt と書いてある手順だけを行う」と書いてあるので、選び方は合っていて、できたファイルも正しい内容でした。ただ、その言葉が入っていない行に大事なことが書いてあれば、見落としても「欠けなし」と出る作りでした。
 
-届いた割合は、点検の控え（`docs_low_uncut`）には残っています。返答に貼る 1 行には出ません。上の表のうち、手順書を読む 6 回も記録で数え直しました。こちらは、中身がモデルに渡っています。
+上の表のうち、手順書を読む 6 回も記録で数え直しました。こちらは、中身がモデルに渡っています。
+
+そこで、点検を直しました。同じ記録に当てると、1 行目はこう変わります。
+
+```text
+決まりの点検: 異常なし（決まり 4 本とも届いている・資料 4 本のうち 3 本は一部だけ）
+```
+
+2 行目以降には、資料ごとの割合と、「全部読む依頼なら、中身をそのまま出力して読み直す」という案内が出ます。
+
+直した版で、同じ仕事をもう 1 回させました。最初の点検で「3 本は一部だけ」と出ると、モデルは手順書を分けて読み直し、2 回目の点検で「欠けなし」になりました。記録で数えても、3 本とも全部の行が渡っています。下の全文は、直した版です。
 
 <details><summary>rules-check.ps1 の全文</summary>
 
@@ -473,6 +485,7 @@ Codex の code mode では、モデルが JavaScript を書いて、その中か
     1. 決まり（rules-read.list.json のファイル）: 各ファイルの行のうち、いまの会話に届いている割合
     2. 資料: Get-Content などで丸ごと読もうとした .md のうち、その読み取りが途中で切られ
        （切り詰めの印がある）、その後も届いた割合が低いままのもの
+    3. 一部だけの資料: 切られてもいないのに、届いた割合が低いもの。異常にはせず、1 行目に本数を出す
   1 行目が、報告にそのまま貼る行。2 行目以降は、欠けているものと直し方。
   終了コード: 0 異常なし / 2 異常あり / 3 点検できない（会話の記録を特定できない）。
   いまの会話の記録は、Codex がコマンドに渡す CODEX_THREAD_ID と CODEX_HOME から選ぶ。
@@ -547,7 +560,7 @@ if (-not $Rollout -or -not (Test-Path -LiteralPath $Rollout)) {
 }
 
 # ---- 記録を読む（1 回目: 最後の要約の位置と作業フォルダ。2 回目: 最後の要約より後だけを数える）
-$headRx = [regex]::new('^\{"timestamp":"[^"]+",(?:"ordinal":\d+,)?"type":"([a-z_]+)","payload":\{(?:"type":"([a-z_]+)")?', $rxo)
+$headRx = [regex]::new('^\{"timestamp":"(?<at>[^"]+)",(?:"ordinal":\d+,)?"type":"([a-z_]+)","payload":\{(?:"type":"([a-z_]+)")?', $rxo)
 $cwdRx = [regex]::new('"cwd":"((?:[^"\\]|\\.)*)"', $rxo)
 $cleanRx = [regex]::new('[\\"]', $rxo)
 $splitRx = [regex]::new('[ \t]*\r?\n[ \t]*', $rxo)
@@ -580,6 +593,7 @@ for ($i = 0; $i -lt $lines.Count; $i++) {
 
 $seen = [Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
 $cands = [Collections.Generic.Dictionary[string, bool]]::new([StringComparer]::OrdinalIgnoreCase)   # 資料の場所 → 読み取りが切られたか
+$readAt = [Collections.Generic.Dictionary[string, string]]::new([StringComparer]::OrdinalIgnoreCase)  # 資料の場所 → 最後に丸ごと読もうとした時刻
 $pending = [Collections.Generic.Dictionary[string, object]]::new()                                    # 呼び出しの番号 → その呼び出しが丸ごと読もうとした資料
 $openReads = [Collections.Generic.List[string]]::new()                                                # 次の呼び出し結果が出るまでに実行された、丸ごとの読み取り
 $nCalls = 0; $nOuts = 0; $nCutOuts = 0
@@ -641,6 +655,7 @@ function Find-WholeReads([string]$cmdText, [string]$workdir, [Collections.Generi
         elseif (-not [IO.Path]::IsPathRooted($p)) { if (-not $base) { continue }; $p = [IO.Path]::Combine($base, $p) }
         $full = [IO.Path]::GetFullPath($p)
         if (-not $cands.ContainsKey($full)) { $cands[$full] = $false }
+        $readAt[$full] = $script:at
         $found.Add($full)
       } catch { }
     }
@@ -652,6 +667,7 @@ for ($i = $lastCompact + 1; $i -lt $lines.Count; $i++) {
   # 種類は行の先頭 200 文字だけで見る（画像を含む行は 1 行が数百万文字ある）
   $m = $headRx.Match($(if ($line.Length -gt 200) { $line.Substring(0, 200) } else { $line }))
   if (-not $m.Success) { continue }
+  $script:at = $m.Groups['at'].Value
   $t = $m.Groups[1].Value
   if ($t -eq 'event_msg') {
     # 実際に実行されたコマンド（モデルが JavaScript で組み立てたコマンドは、ここにしか実物が無い）
@@ -761,6 +777,12 @@ $docs = @(foreach ($f in @($cands.Keys)) {
 $rulesMissing = @($rules | Where-Object { $_.pct -lt $Threshold })
 $docsMissing = @($docs | Where-Object { $_.cut -and $_.pct -lt $Threshold } | Sort-Object pct)
 $docsLowUncut = @($docs | Where-Object { -not $_.cut -and $_.pct -lt $Threshold })
+# 切られてはいないのに、中身が一部しか渡っていない資料（プログラムの中で受け取り、選んだ行だけを出した読み方）。
+# 読んだあとに書き換わったファイルは、いまの中身と比べられないので数えない
+$docsPartial = @($docsLowUncut | Where-Object {
+    $w = [DateTimeOffset]::MinValue
+    [DateTimeOffset]::TryParse($readAt[$_.file], [Globalization.CultureInfo]::InvariantCulture, 'AssumeUniversal', [ref]$w) -and (Get-Item -LiteralPath $_.file).LastWriteTimeUtc -le $w.UtcDateTime
+  } | Sort-Object pct)
 $ok = ($rulesMissing.Count -eq 0 -and $docsMissing.Count -eq 0)
 
 $parts = [Collections.Generic.List[string]]::new()
@@ -769,7 +791,9 @@ else {
   $parts.Add("決まり $($rules.Count) 本のうち $($rulesMissing.Count) 本が欠けている")
   if ($compactions -gt 0) { $parts.Add('会話の要約のあと読み直していない') }
 }
-if ($docsMissing.Count -eq 0) { $parts.Add("丸ごと読んだ資料 $($docs.Count) 本に欠けなし") } else { $parts.Add("読み取りが切られて欠けたままの資料 $($docsMissing.Count) 本") }
+if ($docsMissing.Count -gt 0) { $parts.Add("読み取りが切られて欠けたままの資料 $($docsMissing.Count) 本") }
+if ($docsPartial.Count -gt 0) { $parts.Add("資料 $($docs.Count) 本のうち $($docsPartial.Count) 本は一部だけ") }
+elseif ($docsMissing.Count -eq 0) { $parts.Add("丸ごと読んだ資料 $($docs.Count) 本に欠けなし") }
 $line1 = '決まりの点検: ' + $(if ($ok) { '異常なし' } else { '異常あり' }) + '（' + ($parts -join '・') + '）'
 
 $sw.Stop()
@@ -779,6 +803,7 @@ $result = [ordered]@{
   rules = @($rules | ForEach-Object { [ordered]@{ name = $_.name; pct = $_.pct } })
   docs = $docs.Count
   docs_missing = @($docsMissing | ForEach-Object { [ordered]@{ file = $_.file; pct = $_.pct } })
+  docs_partial = @($docsPartial | ForEach-Object { [ordered]@{ file = $_.file; pct = $_.pct } })
   docs_low_uncut = @($docsLowUncut | ForEach-Object { [ordered]@{ file = $_.file; pct = $_.pct } })
   ms = [int]$sw.ElapsedMilliseconds
 }
@@ -786,6 +811,10 @@ Write-CheckLog ([ordered]@{ at = (Get-Date).ToString('o'); thread_env = [bool]$e
 if ($Json) { $result | ConvertTo-Json -Compress -Depth 6; exit $(if ($ok) { 0 } else { 2 }) }
 
 $line1
+if ($docsPartial.Count -gt 0) {
+  '一部だけ渡った資料: ' + (($docsPartial | Select-Object -First 8 | ForEach-Object { "$($_.file) $($_.pct)%" }) -join '、')
+  '必要な所だけを選んで読む依頼なら、このままでよい。全部読む依頼なら、中身をそのまま出力して読み直し、もう一度この点検を実行して、1 行目を報告に貼る。'
+}
 if (-not $ok) {
   if ($rulesMissing.Count -gt 0) {
     '欠けている決まり: ' + (($rulesMissing | ForEach-Object { "$($_.name) $($_.pct)%" }) -join '、')
@@ -883,7 +912,7 @@ developer と user のメッセージ、それに要約そのものです。道�
 - 会話の要約が入ったあと、モデルが点検に従って読み直すか
 - モデルが道具を実行しない回。受け取りの控えが残らないことと、返答の最後の 1 行が無いことで気づく前提です
 - 資料として数えるのは、`Get-Content`・`cat`・`type` で丸ごと読もうとした `.md` だけです。ほかの拡張子や、別の読み方は数えていません
-- effort が high の設定での点検は、1 回だけです。そこで見つかった穴は「見分けられなかった回」に書きました
+- effort が high の設定での点検は、2 回だけです
 - Windows と PowerShell 7 以外の環境
 
 ## あわせて読みたい
