@@ -7,7 +7,7 @@ tags:
   - メール転送
   - Security
 private: false
-updated_at: '2026-12-04T10:39:41+09:00'
+updated_at: '2026-12-04T10:48:19+09:00'
 id: ad6fa21a6f8c4c208820
 organization_url_name: null
 slide: false
