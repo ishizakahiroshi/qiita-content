@@ -1,17 +1,19 @@
 ---
-title: "Cloudflare Email Routing と Worker で、独自ドメイン宛てのメールを複数の受信箱へ同時に転送する"
+title: Cloudflare Email Routing と Worker で、独自ドメイン宛てのメールを複数の受信箱へ同時に転送する
 tags:
-  - Cloudflare
+  - cloudflare
   - CloudflareWorkers
   - 独自ドメイン
   - メール転送
-  - セキュリティ
+  - Security
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-04T10:39:41+09:00'
+id: ad6fa21a6f8c4c208820
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![1通のメールが複数の受信箱へ分かれていく表紙](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-03_email-fanout_hero.png)
