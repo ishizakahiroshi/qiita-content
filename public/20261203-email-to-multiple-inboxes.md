@@ -26,6 +26,11 @@ agreed_posting_campaign_term: false
 
 ![確認コードが届く3つの道](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-03_email-fanout_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-03_email-to-multiple-inboxes/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 銀行やサービスの確認コードが1つの受信箱にしか届かないと、その受信箱に入れなくなった日に手続きが止まります。登録するのは自分のドメインの住所にして、届いたメールを会社の違う複数の受信箱へ渡すようにしました。
 
 考えた経緯は前の記事に書いています。[Googleは使い続けたい。でも、生活の単一障害点にはしたくない](https://ishizakahiroshi.com/articles/2026/2026-11-30_google-single-point-of-failure/)
