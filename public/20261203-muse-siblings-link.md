@@ -38,6 +38,11 @@ Claude のアカウントを6つ使っています。役割ごとに分けた「
 
 ![](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-03_muse-siblings-link_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-03_muse-siblings-link/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 ## なぜ直接つながらないのか
 
 最初に試したのは、ネットワークで直接つなぐ案でした。結論は早かったです。
