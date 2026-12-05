@@ -24,6 +24,12 @@ agreed_posting_campaign_term: false
 - レビューや例外承認を実行条件に結びつけ、組織としてミスを止める設計が大切です。
 
 ![多層防御の要約](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-05_rakuten-security_infographic.png)
+
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-05_rakuten-security/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 ## 1. まず、何が起きたのかと、何が分からないのか
 
 今回の題材は、楽天証券が2026年12月4日に公表した情報漏えいに関する第3報です。技術者として読んでいて、正直なところ、気になることが次々と出てきました。ただ、事故のたびに担当者の技術力を批判するだけでは、次に自分がシステムを作るときに役に立ちません。
