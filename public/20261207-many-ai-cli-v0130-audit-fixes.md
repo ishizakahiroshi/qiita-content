@@ -1,17 +1,19 @@
 ---
-title: "公開前のセキュリティ監査で9件直したら、反証役のAIに2か所崩された（many-ai-cli v0.13.0）"
+title: 公開前のセキュリティ監査で9件直したら、反証役のAIに2か所崩された（many-ai-cli v0.13.0）
 tags:
   - 個人開発
   - AIエージェント
-  - セキュリティ
+  - Security
   - Git
   - ClaudeCode
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-07T18:35:17+09:00'
+id: c1b5691dac989657f2b4
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 ![ヒーロー：直したはずの穴を、反証役の AI がもう一度開けにくる many-ai-cli v0.13.0](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-07_many-ai-cli-v0130_hero.png)
 
