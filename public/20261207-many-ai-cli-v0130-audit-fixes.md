@@ -25,6 +25,11 @@ agreed_posting_campaign_term: false
 
 ![インフォグラフィック：監査で 9 件 → 直す → 崩す役が 2 か所崩す → 直し直して v0.13.0](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-07_many-ai-cli-v0130_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-07_many-ai-cli-v0130-audit-fixes/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 12 月 7 日の朝 7 時の時点で、v0.13.0 のタグを打つ準備はできていました。CHANGELOG も確定して、検査も全部通っていた。
 
 それでも打つ前に、アプリ全体のセキュリティ監査を 1 回回しました。前回、11 月 12 日の監査では確定が 31 件。今回は 9 件です。減ったのはうれしいのですが、中身を読むと、前回塞いだつもりの穴のすぐ横に開いている穴が 2 つありました。
