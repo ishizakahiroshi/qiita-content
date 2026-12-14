@@ -1,5 +1,5 @@
 ---
-title: "別アカウントのAI同士に仕事を頼み合う方法（呼び鈴ファイルとhookで無人往復）"
+title: 別アカウントのAI同士に仕事を頼み合う方法（呼び鈴ファイルとhookで無人往復）
 tags:
   - AIエージェント
   - 生成AI
@@ -7,11 +7,13 @@ tags:
   - 自動化
   - Muse
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-14T12:33:19+09:00'
+id: c57b5b9dbb6e96a940e5
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 先に、結論を3行で書きます。
