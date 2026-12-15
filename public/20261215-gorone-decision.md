@@ -1,5 +1,5 @@
 ---
-title: "AIエージェントに仕事を任せたら、人間の仕事は「判断面の設計」になった"
+title: AIエージェントに仕事を任せたら、人間の仕事は「判断面の設計」になった
 tags:
   - AIエージェント
   - 個人開発
@@ -7,11 +7,13 @@ tags:
   - プロジェクト管理
   - 生成AI
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-15T10:40:52+09:00'
+id: 86d401065cb2a545acdc
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 先に、結論を3行で書きます。
