@@ -24,6 +24,8 @@ agreed_posting_campaign_term: false
 
 ![](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-17_heartdesk-fan_infographic.png)
 
+- 読み物として読みたい人向け：[note版](https://note.com/ishizakahiroshi/n/n92a8e526193f)
+
 対象は自作の監視ダッシュボード [heartdesk](https://github.com/ishizakahiroshi/heartdesk)（Go製、公開リポジトリ）です。2014年製MacBook Air（i5-4260U、4スレッド）にLinuxを入れた自宅サーバーで動かしています。
 
 ## 症状
