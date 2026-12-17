@@ -7,16 +7,13 @@ on:
       - main
       - master
     paths-ignore:
-      - '.github/workflows/publish.yml'
-      - '.github/workflows/publish-one.yml'
-      - '.github/workflows/publish-bugfix-rework.yml'
-      - '.github/workflows/publish-disk-storage.yml'
-      - '.github/workflows/publish-codex-status.yml'
-      - '.github/workflows/publish-ci-learning.yml'
+      - '.github/workflows/publish*.yml'
+      - '.github/dependabot.yml'
+      - 'scripts/qiita-one/**'
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -27,11 +24,14 @@ jobs:
     runs-on: ubuntu-latest
     environment: qiita-publish
     timeout-minutes: 5
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
+      # Credentials stay in the checkout: the publish action commits and pushes the updated articles.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - uses: increments/qiita-cli/actions/publish@v1
+      - uses: increments/qiita-cli/actions/publish@0e8bb5e2e16b11940761db77e52a9b9f041f5976 # v1.13.0
         with:
           qiita-token: ${{ secrets.QIITA_TOKEN }}
           root: "."
