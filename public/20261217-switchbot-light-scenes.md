@@ -24,7 +24,11 @@ agreed_posting_campaign_term: false
 
 ![](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-17_switchbot-light-scenes_infographic.png)
 
-<!-- 読み方ブロック後入れ: 要約版ページ配信確認後に要約版リンクと「- 読み物として読みたい人向け：[note版](URL)」をここへ入れる -->
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-17_switchbot-light-scenes/)
+- 読み物として読みたい人向け：[note版](https://note.com/ishizakahiroshi/n/n856f078777f4)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
 
 ## 結局これをやる
 
