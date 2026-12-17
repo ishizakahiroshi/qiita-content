@@ -1,5 +1,5 @@
 ---
-title: "SwitchBot APIでシーリングライトの明るさと色温度を変える方法（常夜灯から全灯までのシーン実装）"
+title: SwitchBot APIでシーリングライトの明るさと色温度を変える方法（常夜灯から全灯までのシーン実装）
 tags:
   - SwitchBot
   - スマートホーム
@@ -7,11 +7,13 @@ tags:
   - 個人開発
   - API
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-17T11:34:57+09:00'
+id: 0509f1f92a491097cf85
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 先に、結論を3行で書きます。
