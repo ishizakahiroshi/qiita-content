@@ -1,0 +1,98 @@
+{
+  "rust-prerelease-rollout": {
+    "basename": "rust-prerelease-rollout",
+    "source_repo": "ishizakahiroshi/doxguard",
+    "source_dir": "docs/bot/article/rust-prerelease-rollout",
+    "manuscript": "draft.md",
+    "images": {
+      "count": 4,
+      "name_pattern": "^(0[1-4])_\\d{4}-\\d{2}-\\d{2}_rust-prerelease-rollout_(hero|infographic|illustration|fig)\\.png$",
+      "name_pattern_message": "Final PNG assets require numbers 01-04 and roles hero/infographic/illustration/fig"
+    },
+    "strict_receipt": false,
+    "enumerate_existing_marker": false,
+    "require_string_id_and_updated_at": false,
+    "classify_cli_failure": false
+  },
+  "bugfix-delegation-rework-20261018": {
+    "basename": "bugfix-delegation-rework-20261018",
+    "source_repo": "ishizakahiroshi/qiita-content",
+    "source_dir": "public/20261018-bugfix-delegation-rework",
+    "manuscript": "draft.md",
+    "images": {
+      "count": 4,
+      "name_pattern": "^(0[1-4])-(hero|infographic|illustration|state-flow)\\.png$",
+      "name_pattern_message": "Final PNG assets require numbers 01-04 and roles hero/infographic/illustration/state-flow"
+    },
+    "strict_receipt": false,
+    "enumerate_existing_marker": false,
+    "require_string_id_and_updated_at": false,
+    "classify_cli_failure": false
+  },
+  "20261005-disk-storage": {
+    "basename": "20261005-disk-build-storage",
+    "source_repo": "ishizakahiroshi/doxguard",
+    "source_dir": "docs/bot/article/disk-storage",
+    "manuscript": "publish/qiita.md",
+    "images": {
+      "count": 4,
+      "size": [1600, 900],
+      "sha256": {
+        "01_hero.png": "9cb71abe0400e3c09ecc930bdc463c3f58ffd35c3fb8a64e5a247bc22da5f0d1",
+        "02_infographic.png": "685ab97af3f0b4c8b9ed6861836b1d0c41e44f13092929dbd4106f20f7b9b6c3",
+        "03_illustration.png": "4d1997d68e0d19ff5325f9a50db19ecdc0102530643a1a4f8a6ed6efd47697f2",
+        "04_fig-flow.png": "7a6abcd00d14d1a2e6b77d5b56b9c42adab776926cc59013eb9371d3b79f573d"
+      }
+    },
+    "strict_receipt": true,
+    "enumerate_existing_marker": true,
+    "require_string_id_and_updated_at": true,
+    "classify_cli_failure": true
+  },
+  "codex-status-contradictions-20261018": {
+    "basename": "codex-status-contradictions-20261018",
+    "source_repo": "ishizakahiroshi/qiita-content",
+    "source_dir": "public/20261018-codex-status-contradictions",
+    "manuscript": "draft.md",
+    "images": {
+      "count": 5,
+      "sha256": {
+        "01-hero.png": "d7786a4a8425132e875dd02a99cfe8396453e8c73df2193aeeb50cd751d4c0dd",
+        "02-overview.png": "c24d7b4dc7c9a5e789fbe7ccbdedf21049d7ede8c377055ecf5feaff84c4b774",
+        "03-status-sequence.png": "641bdd8fa3ed322330577bd0d9e62c1492a62c25be8962c43b4e980e09a177ea",
+        "04-illustration.png": "dffdb5f1b4280a46293b058530a787a83d9662e2f2e2fe9782cbf6c01f07d14c",
+        "05-user-actions.png": "1440db3ee25bc04b546f70577994863f129e2d11a6b31779dbc07895515d222b"
+      }
+    },
+    "strict_receipt": true,
+    "enumerate_existing_marker": true,
+    "require_string_id_and_updated_at": true,
+    "classify_cli_failure": true
+  },
+  "ci-cd-learning-20261102": {
+    "basename": "ci-cd-learning-20261102",
+    "source_repo": "ishizakahiroshi/qiita-content",
+    "source_dir": "public/20261102-ci-cd-learning",
+    "manuscript": "draft.md",
+    "manuscript_sha256": "78c59a1f36c3e821f58a6b38e43a07d5d1e9bff220410e58d7d20b9ba5c8346d",
+    "images": {
+      "count": 6,
+      "sha256": {
+        "01_2026-11-02_ci-cd-learning_hero.png": "53b1bb7d1436ddfacfbc486c0d1af84aef6b7d1e0e723cbb313629bfcabd5726",
+        "02_2026-11-02_ci-cd-learning_infographic.png": "ccf3b8aeff4cdb8ed769920cd07630862c36a17f3a9f6bb5e4b2d4da19356100",
+        "03_2026-11-02_ci-cd-learning_illustration-repeated-checks.png": "c1e230a623bdaaefb9a5a043896d321fb058c56e257cd7ec895c3c7b4ca23e88",
+        "04_2026-11-02_ci-cd-learning_fig1.png": "6ee0ededf577391183cb286df5be781faeee0150fd4c630dd87c4c7eb15be9c2",
+        "05_2026-11-02_ci-cd-learning_illustration-clear-flow.png": "7e231df491a1682baaeae14a3210cce598bedf54d2d26f45e165686e5dd030b4",
+        "06_2026-11-02_ci-cd-learning_fig2.png": "0d8dbb2c7ff45cad54a48b5e154196be0d98fc4f5e4a1c1473b31a818624af36"
+      }
+    },
+    "summary": {
+      "url": "https://ishizakahiroshi.com/articles/2026/2026-11-02_ci-cd-learning/",
+      "anchor_reference": 1
+    },
+    "strict_receipt": true,
+    "enumerate_existing_marker": true,
+    "require_string_id_and_updated_at": true,
+    "classify_cli_failure": true
+  }
+}
