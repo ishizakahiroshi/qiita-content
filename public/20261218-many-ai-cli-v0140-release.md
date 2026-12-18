@@ -9,7 +9,7 @@ tags:
   - Antigravity
   - tailscale
 private: false
-updated_at: '2026-12-18T14:55:45+09:00'
+updated_at: '2026-12-18T15:10:40+09:00'
 id: d42057bc846242ca7b65
 organization_url_name: null
 slide: false
