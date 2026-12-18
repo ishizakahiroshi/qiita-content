@@ -26,6 +26,11 @@ agreed_posting_campaign_term: false
 
 ![記事の要約](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-18_clef-nightly-review_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-18_clef-nightly-review-eval/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 Cloudflare の Workers AI に、文章ではなく「はい・いいえの確率」を返すモデルがあります。`@cf/cloudflare/clef` と `@cf/cloudflare/clef-flash` です。公式のページでは、状態と質問の一覧を渡すと判断を返す decision model と説明されています（ https://developers.cloudflare.com/workers-ai/models/clef/ ）。この記事では「判断専用の AI」と呼びます。
 
 これを、自作ツールの中で正規表現が決めている判定の代わりに入れる価値があるのか。入れる前に、自分の実データで測りました。2026 年 12 月 18 日の 1 日分の記録です。LLM への置き換えで迷っている方の、測り方の材料になればと思います。
