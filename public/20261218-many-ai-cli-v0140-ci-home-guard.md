@@ -1,5 +1,5 @@
 ---
-title: "手元では全部通るのに、CIでだけ8件落ちた。ホームの守りがリンク越しに効いていなかった（many-ai-cli v0.14.0）"
+title: 手元では全部通るのに、CIでだけ8件落ちた。ホームの守りがリンク越しに効いていなかった（many-ai-cli v0.14.0）
 tags:
   - Rust
   - GitHubActions
@@ -7,11 +7,13 @@ tags:
   - 個人開発
   - Windows
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-18T14:47:17+09:00'
+id: 5c932a758e714c9746fb
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 ![ヒーロー：手元では通るのに、CI でだけ 8 件落ちた](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-18_many-ai-cli-v0140-ci_hero.png)
 
