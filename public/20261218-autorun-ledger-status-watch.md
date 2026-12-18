@@ -26,6 +26,11 @@ agreed_posting_campaign_term: false
 
 ![記事の要約](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-18_autorun-ledger_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-18_autorun-ledger-status-watch/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 朝、AI と一緒に PC の容量を見直していて、ついでに「この PC で自動で動いている物」を全部出してみました。Windows のタスクスケジューラ、ログオン時の自動起動（Run キーとスタートアップフォルダ）、立ち上がったままの WSL です。
 
 定時を書いておく表（JSON 1 枚）は、前から持っていました。載っていたのは 5 件。残りは、道具を作るたびに、その道具が自分でタスクを登録していました。
