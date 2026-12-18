@@ -1,5 +1,5 @@
 ---
-title: "Windowsのタスクスケジューラが散らかったので、自動で動く物を1つの表にまとめて「新しい失敗だけ」知らせるようにした"
+title: Windowsのタスクスケジューラが散らかったので、自動で動く物を1つの表にまとめて「新しい失敗だけ」知らせるようにした
 tags:
   - Windows
   - タスクスケジューラ
@@ -7,11 +7,13 @@ tags:
   - 自動化
   - 個人開発
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-18T12:03:27+09:00'
+id: 3db481a6ae5276c7f3ee
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![机の上に並んだ時計と歯車と、1枚の台帳](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-18_autorun-ledger_hero.png)
