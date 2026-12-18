@@ -25,6 +25,11 @@ agreed_posting_campaign_term: false
 
 ![記事の要約](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-18_many-ai-cli-v0140-ci_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-18_many-ai-cli-v0140-ci-home-guard/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 12 月 18 日の朝、v0.14.0 のタグを打つ前に、公開リポの main へ最新の中身を入れました。3 日前の候補では、同じ CI が全部通っていました。
 
 結果は赤でした。Rust の試験が、OS ごとにばらばらの数で落ちています。手元の Windows で回すと、全部通ります。
