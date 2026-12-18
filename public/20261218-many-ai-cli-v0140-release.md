@@ -1,17 +1,21 @@
 ---
-title: "many-ai-cli v0.14.0：自分で足した AI CLI に契約とモデルを渡す、Tailscale 経由の token なしサインイン、OpenCode 2 対応"
+title: >-
+  many-ai-cli v0.14.0：自分で足した AI CLI に契約とモデルを渡す、Tailscale 経由の token
+  なしサインイン、OpenCode 2 対応
 tags:
   - 個人開発
   - AIエージェント
-  - OpenCode
+  - opencode
   - Antigravity
-  - Tailscale
+  - tailscale
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-18T14:55:45+09:00'
+id: d42057bc846242ca7b65
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 ![ヒーロー：自分で足したAI CLIも、別の端末からも、同じ1画面で many-ai-cli v0.14.0](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-18_many-ai-cli-v0140_hero.png)
 
