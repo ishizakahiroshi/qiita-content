@@ -27,6 +27,11 @@ agreed_posting_campaign_term: false
 
 ![記事の要約](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/02_2026-12-18_many-ai-cli-v0140_infographic.png)
 
+時間に合わせて、読み方を選べます。
+
+- 少し忙しい人向け：[5分で読める要約版（個人サイト）](https://ishizakahiroshi.com/articles/2026/2026-12-18_many-ai-cli-v0140/)
+- もっと深掘りしたい人は、このまま本文へどうぞ。
+
 前回の v0.13.0 から 11 日。CHANGELOG の数で言うと、足したものが 9、変えたものが 5、直したものが 17、安全まわりが 29 です。今回は安全まわりがいちばん多い版になりました。
 
 数で見ると守りの版ですが、使う側から見える変化は「同梱の 7 本以外の AI と、手元の PC 以外の画面」の 2 つに寄っています。その 4 つを中心に書きます。
