@@ -1,17 +1,19 @@
 ---
-title: "入口のWAFだけで終わらない。Egress監視・DLP・IDS/IPSをどこに置くか"
+title: 入口のWAFだけで終わらない。Egress監視・DLP・IDS/IPSをどこに置くか
 tags:
-  - セキュリティ
-  - ネットワーク
+  - Security
+  - Network
   - DLP
   - IDS
   - インフラ
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-20T12:42:55+09:00'
+id: 69c170d86ab515922462
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![表紙](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-19_egress-monitoring_hero.png)
