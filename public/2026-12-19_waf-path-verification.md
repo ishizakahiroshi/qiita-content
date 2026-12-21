@@ -1,17 +1,19 @@
 ---
-title: "WAFを導入したのに守れないのはなぜか。通信経路とオリジン保護を検証する"
+title: WAFを導入したのに守れないのはなぜか。通信経路とオリジン保護を検証する
 tags:
-  - WAF
-  - セキュリティ
-  - Cloudflare
+  - waf
+  - Security
+  - cloudflare
   - インフラ
   - API
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-21T20:44:47+09:00'
+id: 0ece9d582bee9ae5a11a
+organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![表紙](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-19_waf-path_hero.png)

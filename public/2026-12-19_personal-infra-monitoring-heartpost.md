@@ -1,17 +1,19 @@
 ---
-title: "個人インフラのセキュリティ監視を設計する。ログの最小化とheartpostから考える役割分離"
+title: 個人インフラのセキュリティ監視を設計する。ログの最小化とheartpostから考える役割分離
 tags:
-  - セキュリティ
+  - Security
   - 監視
   - 個人開発
   - インフラ
   - Go
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-21T20:44:47+09:00'
+id: 04a7a927698bc75e953b
+organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![表紙](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-19_minimal-monitoring_hero.png)
