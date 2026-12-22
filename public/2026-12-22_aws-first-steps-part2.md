@@ -1,17 +1,19 @@
 ---
-title: "AWSをはじめて触る【第2部】サーバーを立てる前に、EC2とお金の仕組みを自分の言葉にする"
+title: AWSをはじめて触る【第2部】サーバーを立てる前に、EC2とお金の仕組みを自分の言葉にする
 tags:
   - AWS
   - EC2
   - 初心者
   - IAM
-  - クラウド
+  - Cloud
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-22T20:24:45+09:00'
+id: 07f7f25943e9d6ad2763
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ![ヒーロー：AWSをはじめて触る #2 EC2とお金を自分の言葉にする](https://raw.githubusercontent.com/ishizakahiroshi/qiita-content/main/public/images/01_2026-12-22_aws-first-steps-part2_hero.png)
