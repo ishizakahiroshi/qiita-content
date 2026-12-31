@@ -1,5 +1,5 @@
 ---
-title: "【2026年12月末時点】Google Cloud常時無料枠＋未課金Gemini APIで公開Web資料を0円並列取得・構造化抽出する設計と課金ガード"
+title: 【2026年12月末時点】Google Cloud常時無料枠＋未課金Gemini APIで公開Web資料を0円並列取得・構造化抽出する設計と課金ガード
 tags:
   - GoogleCloud
   - CloudRun
@@ -7,11 +7,13 @@ tags:
   - Python
   - 個人開発
 private: false
-updated_at: ''
-id: ''
-organization_url_name: ''
+updated_at: '2026-12-31T16:02:14+09:00'
+id: 8e2753e60cde4e0b086c
+organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 先に、結論を3行で書きます。
